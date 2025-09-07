@@ -1,12 +1,23 @@
-# React + Vite
+# Learning Dashboards Project
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This is a personal learning project where I built two interactive dashboards to practice web development skills.
 
-Currently, two official plugins are available:
+## Overview
+The project features:  
+- **Weather Dashboard** – displays live weather updates.  
+- **Bitcoin Price Dashboard** – shows real-time cryptocurrency prices.  
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+The purpose of this project is to explore data visualization, API integration, and UI development in React.
 
-## Expanding the ESLint configuration
+## Tech Stack & Tools
+- **React** – frontend framework  
+- **Shadcn UI** – for modern, responsive UI components  
+- **Chart.js** – for data visualization and charts  
+- **Fetch API / Axios** – to retrieve data from public APIs  
+- **Tailwind CSS** – for styling  
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Features
+- Interactive charts for weather and Bitcoin price trends  
+- Learning-focused project for practicing API usage, chart rendering, and Using Outside APIs like Third Party
+
+
